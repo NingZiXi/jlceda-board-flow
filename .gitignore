@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# 任务目录里的读板数据、备份、导出文件不进仓库
+job.json
+state/
+backup/
+gb/
+siwave/
+*.raw
+*.log
